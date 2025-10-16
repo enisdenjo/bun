@@ -54,6 +54,7 @@ include(GenerateDependencyVersions)
 # --- Targets ---
 
 include(BuildBun)
+include(BuildBunLibrary)
 
 # --- Analysis ---
 
